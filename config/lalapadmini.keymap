@@ -236,7 +236,7 @@
         };
     };
 
-    macros {
+ macros {
         MACRO_LTAP: MACRO_LTAP {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -251,11 +251,11 @@
             label = "BT_MAC";
         };
 
-        bt_iphone: bt_win {
+        bt_iphone: bt_iphone {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 2 &to 0>;
-            label = "BT_WIN";
+            label = "BT_IPHONE";
         };
 
         bt_android: bt_android {
@@ -268,7 +268,7 @@
         bt_win: bt_win {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 1 &to 1>;
+            bindings = <&bt BT_SEL 1 &tog 1>;
             label = "BT_WIN";
         };
     };
