@@ -275,7 +275,7 @@
         new_macro: new_macro {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LANGUAGE_2>;
+            bindings = <&kp LANGUAGE_2 &kp LS(X) &kp STAR &kp UNDER &kp POUND &kp G &kp QMARK &kp LS(E) &kp LS(X) &kp LS(Y) &kp Z &kp STAR &kp N8 &kp LS(J) &kp D &kp P &kp RET>;
             label = "NEW_MACRO";
         };
     };
@@ -288,19 +288,19 @@
             sensor-bindings = <&scroll_down_up>, <&scroll_up_down>;
 
             bindings = <
-&lt 1 Q            &lt 2 W          &kp E              &kp R                &kp T           &mt2 LS(LG(U)) Y  &mt2 LS(LC(D)) U      &mt2 LS(LG(J)) I  &mt2 LS(LG(I)) O  &mt2 LS(LG(D)) P
-&mt2 LCTRL A       &lt 10 S         &mt2 LANGUAGE_2 D  &mt2 LANGUAGE_1 F    &kp G           &kp H             &mkp2 LCLK J          &mt2 LG(SPACE) K  &mkp2 RCLK L      &mt2 LEFT_SHIFT MINUS
-&mt2 LEFT_SHIFT Z  &mt2 LEFT_ALT X  &kp C              &bt_kp_and 0 V       &bt_kp_win 0 B  &bt_kp_mac 0 N    &bt_kp_iphone 0 M     &kp COMMA         &kp PERIOD        &mt LCMD SLASH
-&mo 11             &kp LCTRL                           &mt2 LEFT_GUI SPACE  &lt 9 TAB       &lt 10 BACKSPACE  &mt2 RIGHT_GUI ENTER                    &new_macro        &mo 2
+&lt 1 Q            &lt 2 W              &kp E              &kp R                &kp T           &mt2 LS(LG(U)) Y  &mt2 LS(LC(D)) U      &mt2 LS(LG(J)) I  &mt2 LS(LG(I)) O  &mt2 LS(LG(D)) P
+&mt2 LCTRL A       &lt 10 S             &mt2 LANGUAGE_2 D  &mt2 LANGUAGE_1 F    &kp G           &kp H             &mkp2 LCLK J          &mt2 LG(SPACE) K  &mkp2 RCLK L      &mt2 LEFT_SHIFT MINUS
+&mt2 LEFT_SHIFT Z  &mt2 LEFT_ALT X      &kp C              &bt_kp_and 0 V       &bt_kp_win 0 B  &bt_kp_mac 0 N    &bt_kp_iphone 0 M     &kp COMMA         &kp PERIOD        &mt LCMD SLASH
+&mo 11             &mt2 LEFT_GUI ENTER                     &mt2 LEFT_GUI SPACE  &lt 9 TAB       &lt 10 BACKSPACE  &mt2 RIGHT_GUI ENTER                    &new_macro        &mo 2
             >;
         };
 
         win_android {
             bindings = <
-&kp Q                 &kp W            &kp E              &kp R                    &kp T           &mt2 LG(LEFT_ARROW) Y  &kp U             &mt2 LG(UP_ARROW) I  &mt2 LG(RIGHT_ARROW) O  &kp P
-&mt2 LCTRL A          &lt 10 S         &mt2 LANGUAGE_2 D  &mt2 LANGUAGE_1 F        &kp G           &kp H                  &mkp2 LCLK J      &mt2 LC(SPACE) K     &mkp2 RCLK L            &mt2 LEFT_SHIFT MINUS
-&mt2 LEFT_SHIFT Z     &mt2 LEFT_ALT X  &kp C              &bt_kp_iphone 0 V        &bt_kp_mac 0 B  &kp N                  &kp M             &kp COMMA            &kp DOT                 &mt2 LEFT_GUI FSLH
-&mt2 LEFT_WIN ESCAPE  &kp LCTRL                           &mt2 LEFT_CONTROL SPACE  &lt 9 TAB       &lt 10 BACKSPACE       &mt2 LCTRL ENTER                       &new_macro              &trans
+&kp Q                 &kp W             &kp E              &kp R                    &kp T           &mt2 LG(LEFT_ARROW) Y  &kp U             &mt2 LG(UP_ARROW) I  &mt2 LG(RIGHT_ARROW) O  &kp P
+&mt2 LCTRL A          &lt 10 S          &mt2 LANGUAGE_2 D  &mt2 LANGUAGE_1 F        &kp G           &kp H                  &mkp2 LCLK J      &mt2 LC(SPACE) K     &mkp2 RCLK L            &mt2 LEFT_SHIFT MINUS
+&mt2 LEFT_SHIFT Z     &mt2 LEFT_ALT X   &kp C              &bt_kp_iphone 0 V        &bt_kp_mac 0 B  &kp N                  &kp M             &kp COMMA            &kp DOT                 &mt2 LEFT_GUI FSLH
+&mt2 LEFT_WIN ESCAPE  &mt2 LCTRL ENTER                     &mt2 LEFT_CONTROL SPACE  &lt 9 TAB       &lt 10 BACKSPACE       &mt2 LCTRL ENTER                       &new_macro              &trans
             >;
 
             sensor-bindings = <&scroll_down_up>;
